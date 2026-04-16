@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>澄 Sumi — Japanese Restaurant, Mayfair London</title>
+  <meta name="description" content="Sumi is a Michelin-starred Japanese restaurant in Mayfair, London. Experience omakase, kaiseki, and chef's table dining." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Zen+Kaku+Gothic+New:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav id="main-nav">
+    <div class="nav-logo" onclick="showPage('home')">澄 <span>Sumi</span></div>
+    <div class="nav-links" id="nav-links">
+      <a onclick="showPage('home')">Home</a>
+      <a onclick="scrollToSection('menus')">Menu</a>
+      <a onclick="scrollToSection('experience')">Experience</a>
+      <a class="nav-reserve" onclick="showPage('reservation')">Reserve a Table</a>
+    </div>
+    <button class="nav-hamburger" id="nav-hamburger" onclick="toggleMobileNav()" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HOME PAGE ── -->
+  <div id="home-page" class="page active">
+
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-kanji">澄</div>
+      <div class="hero-line"></div>
+      <div class="hero-eyebrow">Mayfair, London · Est. 2018</div>
+      <h1 class="hero-title">The Art of<br><em>Japanese Cuisine</em></h1>
+      <div class="hero-sub">澄 · Sumi · Clarity through simplicity</div>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="showPage('reservation')">Reserve a Table</button>
+        <button class="btn-ghost" onclick="scrollToSection('menus')">Explore Menus</button>
+      </div>
+    </section>
+
+    <section class="philosophy">
+      <div class="philosophy-inner">
+        <div class="section-label center">Our philosophy</div>
+        <p class="philosophy-text">
+          At Sumi, we honour the ancient Japanese principle of <em>ma</em> — the eloquence
+          of space between. Each dish is a meditation, each season a new chapter,
+          each guest a cherished encounter.
+        </p>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section id="menus" class="section menus-section">
+      <div class="section-label">Omakase Journeys</div>
+      <h2 class="section-heading">Curated Tasting Menus</h2>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-card-num">01</div>
+          <div class="menu-card-title">Sakura Omakase</div>
+          <div class="menu-card-jp">さくらおまかせ</div>
+          <p class="menu-card-desc">An eight-course journey celebrating the delicate flavours of spring. Wagyu sashimi, hand-rolled maki with sea trout, and a miso-glazed black cod finale.</p>
+          <div class="menu-card-price">£145 per person</div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-num">02</div>
+          <div class="menu-card-title">Kaiseki Experience</div>
+          <div class="menu-card-jp">懐石料理</div>
+          <p class="menu-card-desc">Twelve courses following the classical kaiseki tradition. Each plate speaks to the season, the land, and the sea in perfect harmony.</p>
+          <div class="menu-card-price">£225 per person</div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-num">03</div>
+          <div class="menu-card-title">Chef's Table</div>
+          <div class="menu-card-jp">シェフズテーブル</div>
+          <p class="menu-card-desc">An exclusive counter experience for up to six guests. Watch our head chef craft your personalised omakase — ingredient choices, stories, and ceremony included.</p>
+          <div class="menu-card-price">From £320 per person</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="exp-section">
+      <div class="exp-grid">
+        <div class="exp-left">
+          <div class="exp-num">15</div>
+          <div class="exp-title">Years of Craftsmanship</div>
+          <p class="exp-text">Head Chef Kenji Nakamura trained for a decade in Kyoto's finest ryotei before bringing his artistry to London. Every technique is rooted in tradition, every flavour elevated by creativity.</p>
+        </div>
+        <div class="exp-right">
+          <blockquote class="exp-quote">
+            "One Michelin star. Three consecutive AA Rosettes. Named Best Japanese Restaurant in the UK — Tatler 2024."
+            <cite>Our Accolades</cite>
+          </blockquote>
+          <p class="exp-text" style="margin-top:2rem">Private dining available for groups of 6–22. Seasonal sake pairing available with all menus. Wine list curated in partnership with Berry Bros. &amp; Rudd.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="cta-inner">
+        <div class="section-label center gold">Table Reservations</div>
+        <h2 class="cta-heading">Join Us for an<br><em>Unforgettable Evening</em></h2>
+        <button class="btn-primary" onclick="showPage('reservation')">Reserve Your Table</button>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">澄 Sumi Restaurant</div>
+          <p>12 Berkeley Square, Mayfair<br>London W1J 6BS<br><br>+44 (0)20 7946 0218<br>reservations@sumirestaurant.co.uk</p>
+        </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <p>Monday – Thursday<br>12:00–15:00 / 18:00–23:00</p>
+          <p>Friday – Saturday<br>12:00–15:30 / 17:30–23:30</p>
+          <p>Sunday<br>12:00–16:00</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a onclick="showPage('reservation')">Reservations</a>
+          <a href="#">Private Dining</a>
+          <a href="#">Gift Experiences</a>
+          <a href="#">Press &amp; Awards</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 Sumi Restaurant Ltd · All rights reserved · Mayfair, London
+      </div>
+    </footer>
+
+  </div><!-- /home-page -->
+
+
+  <!-- ── RESERVATION PAGE ── -->
+  <div id="reservation-page" class="page">
+    <div class="reservation-wrapper">
+
+      <div class="res-header">
+        <div class="res-header-label">Table Reservations</div>
+        <h1>Reserve Your Table</h1>
+        <p>予約 · All bookings confirmed via email within 2 hours</p>
+      </div>
+
+      <div class="res-body">
+
+        <!-- Step progress bar -->
+        <div class="res-steps" id="steps-bar">
+          <div class="step active" data-step="1"><div class="step-num">1</div><div class="step-label">Date &amp; Time</div></div>
+          <div class="step" data-step="2"><div class="step-num">2</div><div class="step-label">Guests</div></div>
+          <div class="step" data-step="3"><div class="step-num">3</div><div class="step-label">Details</div></div>
+          <div class="step" data-step="4"><div class="step-num">4</div><div class="step-label">Confirm</div></div>
+        </div>
+
+        <!-- STEP 1: Date & Time -->
+        <div class="form-section active" id="fs-1">
+          <h2 class="form-title">Choose a Date &amp; Time</h2>
+          <p class="form-desc">We are open Monday through Sunday. Friday and Saturday evenings require 48 hours advance booking.</p>
+          <div class="cal-nav">
+            <button class="cal-btn" onclick="changeMonth(-1)">&#8249;</button>
+            <div class="cal-month" id="cal-month-label"></div>
+            <button class="cal-btn" onclick="changeMonth(1)">&#8250;</button>
+          </div>
+          <div class="cal-grid" id="cal-grid"></div>
+          <div class="time-section-label" id="time-heading" style="display:none">Available Times</div>
+          <div class="time-slots" id="time-slots"></div>
+          <div class="form-nav">
+            <div></div>
+            <button class="btn-next" onclick="step1Next()">Continue &#8594;</button>
+          </div>
+        </div>
+
+        <!-- STEP 2: Guests -->
+        <div class="form-section" id="fs-2">
+          <h2 class="form-title">Your Party</h2>
+          <p class="form-desc">Maximum party size is 10. For larger groups please contact us for private dining arrangements.</p>
+
+          <div class="guest-row">
+            <div><div class="guest-label">Adults</div><div class="guest-sub">16 years and over</div></div>
+            <div class="guest-ctrl">
+              <button onclick="changeGuest('adults',-1)">&#8722;</button>
+              <span id="adults-count">2</span>
+              <button onclick="changeGuest('adults',1)">&#43;</button>
+            </div>
+          </div>
+          <div class="guest-row">
+            <div><div class="guest-label">Children</div><div class="guest-sub">Under 16 — children's menu available</div></div>
+            <div class="guest-ctrl">
+              <button onclick="changeGuest('children',-1)">&#8722;</button>
+              <span id="children-count">0</span>
+              <button onclick="changeGuest('children',1)">&#43;</button>
+            </div>
+          </div>
+
+          <div class="pref-label">Dining Occasion</div>
+          <div class="pref-pills" id="occasion-pills">
+            <div class="pill" onclick="selectPill(this,'occasion-pills')">Birthday</div>
+            <div class="pill" onclick="selectPill(this,'occasion-pills')">Anniversary</div>
+            <div class="pill" onclick="selectPill(this,'occasion-pills')">Business Dinner</div>
+            <div class="pill" onclick="selectPill(this,'occasion-pills')">Date Night</div>
+            <div class="pill" onclick="selectPill(this,'occasion-pills')">Celebration</div>
+            <div class="pill" onclick="selectPill(this,'occasion-pills')">No Special Occasion</div>
+          </div>
+
+          <div class="pref-label">Preferred Seating</div>
+          <div class="pref-pills" id="seating-pills">
+            <div class="pill" onclick="selectPill(this,'seating-pills')">Main Dining Room</div>
+            <div class="pill" onclick="selectPill(this,'seating-pills')">Counter / Omakase Bar</div>
+            <div class="pill" onclick="selectPill(this,'seating-pills')">Private Room</div>
+            <div class="pill" onclick="selectPill(this,'seating-pills')">Garden Terrace</div>
+            <div class="pill on" onclick="selectPill(this,'seating-pills')">No Preference</div>
+          </div>
+
+          <div class="form-nav">
+            <button class="btn-back" onclick="goStep(1)">&#8592; Back</button>
+            <button class="btn-next" onclick="goStep(3)">Continue &#8594;</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: Details -->
+        <div class="form-section" id="fs-3">
+          <h2 class="form-title">Your Details</h2>
+          <p class="form-desc">All information is kept confidential and used solely for your reservation.</p>
+
+          <div class="field-grid">
+            <div class="field"><label for="fname">First Name</label><input type="text" id="fname" placeholder="e.g. James" /></div>
+            <div class="field"><label for="lname">Last Name</label><input type="text" id="lname" placeholder="e.g. Whitfield" /></div>
+          </div>
+          <div class="field-grid">
+            <div class="field"><label for="email">Email Address</label><input type="email" id="email" placeholder="your@email.com" /></div>
+            <div class="field"><label for="phone">Phone Number</label><input type="tel" id="phone" placeholder="+44 7700 900123" /></div>
+          </div>
+
+          <div class="pref-label">Menu Preference</div>
+          <div class="pref-pills" id="menu-pills">
+            <div class="pill" onclick="selectPill(this,'menu-pills')">Sakura Omakase (£145)</div>
+            <div class="pill" onclick="selectPill(this,'menu-pills')">Kaiseki Experience (£225)</div>
+            <div class="pill" onclick="selectPill(this,'menu-pills')">Chef's Table (£320+)</div>
+            <div class="pill on" onclick="selectPill(this,'menu-pills')">Decide on Arrival</div>
+          </div>
+
+          <div class="pref-label">Dietary Requirements</div>
+          <div class="pref-pills" id="dietary-pills">
+            <div class="pill" onclick="this.classList.toggle('on')">Vegetarian</div>
+            <div class="pill" onclick="this.classList.toggle('on')">Vegan</div>
+            <div class="pill" onclick="this.classList.toggle('on')">Gluten Free</div>
+            <div class="pill" onclick="this.classList.toggle('on')">Nut Allergy</div>
+            <div class="pill" onclick="this.classList.toggle('on')">Shellfish Allergy</div>
+            <div class="pill" onclick="this.classList.toggle('on')">Halal</div>
+          </div>
+
+          <div class="field" style="margin-top:1.5rem">
+            <label for="notes">Special Requests</label>
+            <textarea id="notes" placeholder="e.g. Window table preferred, celebrating a birthday, sake pairing requested…"></textarea>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="pairing">Beverage Pairing</label>
+              <select id="pairing">
+                <option value="">No pairing required</option>
+                <option>Sake Pairing — £65 per person</option>
+                <option>Wine Pairing — £85 per person</option>
+                <option>Premium Sake &amp; Wine — £120 per person</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="referral">How did you hear about us?</label>
+              <select id="referral">
+                <option>Recommendation</option>
+                <option>Google / Search</option>
+                <option>Instagram / Social</option>
+                <option>Press / Review</option>
+                <option>Previous visit</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-nav">
+            <button class="btn-back" onclick="goStep(2)">&#8592; Back</button>
+            <button class="btn-next" onclick="step3Next()">Review Booking &#8594;</button>
+          </div>
+        </div>
+
+        <!-- STEP 4: Confirm -->
+        <div class="form-section" id="fs-4">
+          <h2 class="form-title">Confirm Your Reservation</h2>
+          <p class="form-desc">Please review your booking details before confirming.</p>
+          <div class="summary-card">
+            <h3>Reservation Summary</h3>
+            <div id="summary-content"></div>
+          </div>
+          <p class="confirm-note">A confirmation email will be sent to your address. For cancellations, please notify us at least 24 hours in advance. A card guarantee of £50 per person may be required for weekend bookings.</p>
+          <div class="form-nav">
+            <button class="btn-back" onclick="goStep(3)">&#8592; Edit</button>
+            <button class="btn-next" onclick="confirmBooking()">Confirm Reservation &#10003;</button>
+          </div>
+        </div>
+
+        <!-- SUCCESS -->
+        <div class="form-section" id="fs-success">
+          <div class="success-page">
+            <div class="success-icon">&#10003;</div>
+            <h2>Reservation Confirmed</h2>
+            <div class="success-ref" id="ref-num"></div>
+            <p>Thank you for choosing Sumi. A confirmation has been sent to your email.</p>
+            <p>We look forward to welcoming you to Berkeley Square.</p>
+            <button class="btn-next" style="margin:2rem auto 0;display:block" onclick="showPage('home')">Return to Homepage</button>
+          </div>
+        </div>
+
+      </div><!-- /res-body -->
+    </div><!-- /reservation-wrapper -->
+  </div><!-- /reservation-page -->
+
+  <script src="app.js"></script>
+</body>
+</html>
